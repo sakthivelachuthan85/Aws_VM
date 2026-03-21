@@ -6,6 +6,6 @@ resource "aws_instance" "demo-server" {
   ami           = "ami-0ec10929233384c7f"  # Replace with valid AMI in your region
   instance_type = "t2.micro"               # Free tier
   tags = {
-    Name = "SRIRAO"
+    Name = "Sakthi"
   }
 }
