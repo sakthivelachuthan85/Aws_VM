@@ -1,5 +1,5 @@
 provider "aws" {
-  region = "us-east-2"  # Choose your AWS region
+  region = "us-east-1"  # Choose your AWS region
 }
  
 resource "aws_instance" "demo-server" {
